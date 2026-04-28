@@ -1,0 +1,8 @@
+# robots.txt — Muskan Russian Spa
+# https://muskanrussianspa.com
+
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://muskanrussianspa.com/sitemap.xml
